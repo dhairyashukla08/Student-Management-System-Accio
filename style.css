@@ -1,0 +1,80 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    font-size: 1.2rem;
+}
+
+.main-container { padding: 20px; }
+
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#search-input {
+    flex: 1;
+    padding: 10px;
+    background-color: #e0e0e0;
+    border: 1px solid #999;
+}
+
+#search-btn {
+    background: black;
+    color: white;
+    padding: 10px 40px;
+    cursor: pointer;
+}
+
+
+.button-group {
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.button-group button {
+    background: black;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    flex: 1;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #d3d3d3;
+}
+
+th, td {
+    border: 1px solid #666;
+    padding: 12px;
+    text-align: left;
+}
+
+th { background-color: #e0e0e0; }
+
+.name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #fff;
+}
